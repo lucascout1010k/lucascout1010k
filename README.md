@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**lucascout1010k/lucascout1010k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou Lucas! 👋
 
-Here are some ideas to get you started:
+Sou estudante de Análise e Desenvolvimento de Sistemas e estou começando minha jornada na área de desenvolvimento.
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Estudante de Análise e Desenvolvimento de Sistemas
+- 💻 Aprendendo desenvolvimento através de projetos práticos
+- 📚 Atualmente estudando desenvolvimento Web e Mobile
+- 🚀 Construindo meu portfólio no GitHub
+## Tecnologias que estou estudando
+
+HTML • CSS • JavaScript • Git • GitHub • Flutter • Dart
+## 🚀 Projetos
+
+### 📱 Desenvolvimento Mobile — Equipe 3
+
+Apresentação interativa criada para um trabalho acadêmico sobre Desenvolvimento Mobile.
+
+🔗 [Repositório no GitHub](https://github.com/lucascout1010k/desenvolvimento-mobile-equipe3)
+
+🌐 [Apresentação online](https://lucascout1010k.github.io/desenvolvimento-mobile-equipe3/)
+## 🔗 Links
+
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-coutinho-64a6a4296/)
+
