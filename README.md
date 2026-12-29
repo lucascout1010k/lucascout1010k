@@ -1,26 +1,43 @@
+# Lucas Matheus
 
-# Olá, eu sou Lucas! 👋
+**Desenvolvedor web em formação | React, Next.js e TypeScript**
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e estou começando minha jornada na área de desenvolvimento.
-## Sobre mim
+Estudante de Análise e Desenvolvimento de Sistemas no UNIPÊ, em João Pessoa (PB). Desenvolvo aplicações web com foco em automação e vendas online. Minha experiência comercial em meios de pagamento me ajuda a entender o problema do cliente antes de escrever o código.
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas
-- 💻 Aprendendo desenvolvimento através de projetos práticos
-- 📚 Atualmente estudando desenvolvimento Web e Mobile
-- 🚀 Construindo meu portfólio no GitHub
-## Tecnologias que estou estudando
+## Projetos
 
-HTML • CSS • JavaScript • Git • GitHub • Flutter • Dart
-## 🚀 Projetos
+### NotíciaPro
 
-### 📱 Desenvolvimento Mobile — Equipe 3
+Plataforma de automação de conteúdo para portais de notícias da Paraíba, em uso com um portal piloto.
 
-Apresentação interativa criada para um trabalho acadêmico sobre Desenvolvimento Mobile.
+- Criação de textos com apoio de inteligência artificial
+- Montagem de artes com a identidade visual de cada portal
+- Publicação no Instagram e no WordPress
 
-🔗 [Repositório no GitHub](https://github.com/lucascout1010k/desenvolvimento-mobile-equipe3)
+**Stack:** Next.js, React, TypeScript, Supabase e Gemini
 
-🌐 [Apresentação online](https://lucascout1010k.github.io/desenvolvimento-mobile-equipe3/)
-## 🔗 Links
+### Paula Modas
 
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-coutinho-64a6a4296/)
+Site de vendas para uma loja de moda.
+
+**Stack:** Next.js, React, TypeScript, Tailwind CSS e Supabase
+
+*O código dos dois projetos é privado. Demonstração disponível mediante contato.*
+
+## Tecnologias
+
+![React](https://img.shields.io/badge/React-1A1A1A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-1A1A1A?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1A1A1A?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1A1A?style=flat-square&logo=javascript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1A1A1A?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1A1A1A?style=flat-square&logo=supabase&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-1A1A1A?style=flat-square&logo=html5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1A1A1A?style=flat-square&logo=git&logoColor=white)
+
+Em estudo: Flutter e Dart.
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/lucas-matheus-64a6a4296/)
 
